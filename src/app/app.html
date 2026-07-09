@@ -1,0 +1,11 @@
+<header class="app-header">
+  <a routerLink="/" class="brand">NgRx DummyJSON</a>
+  <nav aria-label="Primary navigation">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Dashboard</a>
+    <a routerLink="/users" routerLinkActive="active">Users route feature</a>
+  </nav>
+</header>
+
+<main>
+  <router-outlet />
+</main>
